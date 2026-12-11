@@ -5,8 +5,15 @@
     <link>https://www.vectorta.com/insights</link>
     <description>Recruitment, talent development and industry trends for CDMO &amp; CRO organisations from Vector Talent.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 09 Dec 2026 23:06:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 01:09:18 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/vector-talent-insights.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>CDMO Buy-and-Build: Where Integration Breaks and the Hires That Hold It Together</title>
+      <link>https://www.vectorta.com/article/cdmo-buy-and-build-people-integration</link>
+      <category>Industry</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.vectorta.com/article/cdmo-buy-and-build-people-integration</guid>
+    </item>
     <item>
       <title>Can You Trust AI Salary Advice? Why the Number Needs a Second Opinion</title>
       <link>https://www.vectorta.com/article/can-you-trust-ai-salary-advice-why-the-number-needs-a-second-opinion</link>
@@ -702,13 +709,6 @@
       <category>Talent Acquisition</category>
       <pubDate>Tue, 30 Aug 2022 00:00:00 +0000</pubDate>
       <guid>https://www.vectorta.com/article/how-will-the-new-nyc-salary-transparency-law-impact-you</guid>
-    </item>
-    <item>
-      <title>2022: Talent Acquisition in a new world</title>
-      <link>https://www.vectorta.com/article/2022-talent-acquisition-in-a-new-world</link>
-      <category>Talent Acquisition</category>
-      <pubDate>Fri, 12 Aug 2022 00:00:00 +0000</pubDate>
-      <guid>https://www.vectorta.com/article/2022-talent-acquisition-in-a-new-world</guid>
     </item>
     <item>
       <title>ELEVATE: Serendipity, Courage and the Power of &quot;So What&quot;: A Conversation with Susan D'Costa</title>

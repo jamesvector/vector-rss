@@ -5,8 +5,15 @@
     <link>https://www.vectorta.com/insights</link>
     <description>Recruitment, talent development and industry trends for CDMO &amp; CRO organisations from Vector Talent.</description>
     <language>en-gb</language>
-    <lastBuildDate>Wed, 16 Dec 2026 03:29:36 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 18:40:13 +0000</lastBuildDate>
     <atom:link href="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/vector-talent-insights.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Sabina Ouimet-Storrs on Zigzag Careers and Finding Your Fit in Healthcare Private Equity</title>
+      <link>https://www.vectorta.com/article/sabina-ouimet-storrs-zigzag-careers-healthcare-private-equity</link>
+      <category>Industry</category>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://www.vectorta.com/article/sabina-ouimet-storrs-zigzag-careers-healthcare-private-equity</guid>
+    </item>
     <item>
       <title>CDMO Buy-and-Build: Where Integration Breaks and the Hires That Hold It Together</title>
       <link>https://www.vectorta.com/article/cdmo-buy-and-build-people-integration</link>
@@ -165,13 +172,6 @@
       <category>Talent Acquisition</category>
       <pubDate>Fri, 26 Jun 2026 00:00:00 +0000</pubDate>
       <guid>https://www.vectorta.com/article/passive-candidate-recruitment-clinical-development</guid>
-    </item>
-    <item>
-      <title>ELEVATE: An Engineer's Path to Global Business Development: A Conversation with Jenny Gattari</title>
-      <link>https://www.vectorta.com/article/an-engineers-path-to-global-business-development-a-conversation-with-jenny-gattari</link>
-      <category>Leadership</category>
-      <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://www.vectorta.com/article/an-engineers-path-to-global-business-development-a-conversation-with-jenny-gattari</guid>
     </item>
     <item>
       <title>What Embedded Recruitment Actually Means for a CDMO or CRO</title>
